@@ -281,49 +281,6 @@
 			overflow-x: hidden;
 		}
 
-		.learn-doc-box {
-			margin: 12px 0 14px;
-			padding: 12px;
-			border: 1px solid #cfe0f6;
-			border-radius: 12px;
-			background: linear-gradient(180deg, #eef6ff, #f9fbff);
-		}
-
-		.learn-doc-title {
-			margin: 0 0 6px;
-			font-size: 0.92rem;
-			font-weight: 700;
-			color: #0f4c8f;
-		}
-
-		.learn-doc-text {
-			margin: 0 0 10px;
-			font-size: 0.85rem;
-			line-height: 1.55;
-			color: #47698c;
-		}
-
-		.learn-doc-link {
-			display: block;
-			width: 100%;
-			padding: 11px 14px;
-			border: none;
-			border-radius: 10px;
-			background: linear-gradient(135deg, #0d6efd, #0dcaf0);
-			color: #fff;
-			font-size: 0.92rem;
-			font-weight: 700;
-			text-align: center;
-			text-decoration: none;
-			box-shadow: 0 10px 24px rgba(13, 110, 253, 0.22);
-			transition: transform 0.2s ease, box-shadow 0.2s ease;
-		}
-
-		.learn-doc-link:hover {
-			transform: translateY(-1px);
-			box-shadow: 0 14px 28px rgba(13, 110, 253, 0.3);
-		}
-
 		.question-map h3 {
 			margin: 12px 0 10px;
 			font-size: 1rem;
@@ -505,72 +462,6 @@
 			background: #fff;
 			color: #1d4ed8;
 			border: 1px solid #93c5fd;
-		}
-
-		.support-overlay {
-			position: fixed;
-			inset: 0;
-			display: none;
-			align-items: center;
-			justify-content: center;
-			padding: 20px;
-			background: rgba(10, 22, 42, 0.35);
-			backdrop-filter: blur(6px);
-			-webkit-backdrop-filter: blur(6px);
-			z-index: 30000;
-		}
-
-		.support-overlay.active {
-			display: flex;
-		}
-
-		.support-popup {
-			width: min(680px, 96vw);
-			padding: 28px;
-			border-radius: 18px;
-			border: 1px solid rgba(255, 255, 255, 0.45);
-			background: linear-gradient(145deg, rgba(255, 255, 255, 0.72), rgba(240, 248, 255, 0.58));
-			box-shadow: 0 24px 50px rgba(0, 34, 68, 0.28);
-			color: #0d223a;
-			text-align: left;
-		}
-
-		.support-popup h2 {
-			margin: 0 0 12px;
-			color: #0a3d62;
-			font-size: 1.5rem;
-		}
-
-		.support-popup p {
-			margin: 0;
-			font-size: 1.02rem;
-			line-height: 1.75;
-		}
-
-		.support-btn {
-			margin-top: 18px;
-			width: 100%;
-			padding: 14px 16px;
-			border: none;
-			border-radius: 12px;
-			background: linear-gradient(135deg, #0d6efd, #0dcaf0);
-			color: #fff;
-			font-weight: 700;
-			font-size: 1rem;
-			cursor: pointer;
-			box-shadow: 0 10px 24px rgba(13, 110, 253, 0.28);
-			transition: transform 0.2s ease, box-shadow 0.2s ease;
-		}
-
-		.support-btn:hover {
-			transform: translateY(-1px);
-			box-shadow: 0 14px 28px rgba(13, 110, 253, 0.36);
-		}
-
-		.support-note {
-			margin-top: 10px;
-			font-size: 0.9rem;
-			color: #174a7f;
 		}
 
 		.result-overlay {
@@ -1031,18 +922,6 @@
 				font-size: 1.18rem;
 			}
 
-			.support-popup {
-				padding: 22px 18px;
-			}
-
-			.support-popup h2 {
-				font-size: 1.3rem;
-			}
-
-			.support-popup p {
-				font-size: 0.96rem;
-			}
-
 			.hero-score-ring {
 				width: min(72vw, 206px);
 				height: min(72vw, 206px);
@@ -1149,10 +1028,6 @@
 						<div class="timer-label">Thời gian còn lại</div>
 						<div id="timer-value" class="timer-value">150:00</div>
 					</div>
-					<div class="learn-doc-box">
-						<div class="learn-doc-title">Học tập theo tài liệu</div>
-						<a id="learn-doc-link" class="learn-doc-link" href="#" target="_blank" rel="noopener">Mở tài liệu hỗ trợ</a>
-					</div>
 					<button class="btn map-submit-btn" id="submit-btn" type="button">Nộp bài</button>
 					<h3>Bảng câu hỏi</h3>
 					<div id="question-map-grid" class="question-map-grid"></div>
@@ -1178,18 +1053,6 @@
 			</div>
 			<div id="mobile-question-map-grid" class="question-map-grid"></div>
 			<div class="question-map-note">Vàng: đã chọn. Xanh lá: đúng. Đỏ: sai.</div>
-		</div>
-	</div>
-
-	<div id="support-overlay" class="support-overlay" aria-hidden="true">
-		<div class="support-popup" role="dialog" aria-modal="true" aria-labelledby="support-title">
-			<h2 id="support-title">Ủng hộ dự án nhỏ này nhé</h2>
-			<p>
-				Nếu bạn thấy bộ đề này hữu ích, bạn chỉ cần giúp mình 1 click vào link tài trợ bên dưới.
-				Bạn vẫn tiếp tục làm bài bình thường, popup sẽ tự đóng sau khi bạn bấm nút.
-			</p>
-			<button id="support-btn" type="button" class="support-btn">Click để ủng hộ & Tiếp tục làm bài</button>
-			<div class="support-note">Popup sẽ tự đóng sau 5 giây kể từ lúc bạn click.</div>
 		</div>
 	</div>
 
@@ -1265,10 +1128,6 @@
 		const EXPECTED_TOTAL = 120;
 		const EXAM_TIME_SECONDS = 150 * 60;
 		const MAX_SCORE = 1200;
-		const SUPPORT_PROJECT_KEY = "is_supported_project";
-		const SUPPORT_POPUP_PENDING_KEY = "is_support_popup_pending_vact";
-		const MLSA_SUPPORT_LINK = "https://learn.microsoft.com/vi-vn/plans/667ws7tmr06qx5?wt.mc_id=studentamb_508689";
-		const COUNTER_UP_ENDPOINT = "https://api.counterapi.dev/v1/whalio_study/mlsa_clicks/up";
 
 		const quizArea = document.getElementById("quiz-area");
 		const mapGrid = document.getElementById("question-map-grid");
@@ -1298,15 +1157,12 @@
 		const scienceScoreEl = document.getElementById("science-score");
 		const scienceCorrectEl = document.getElementById("science-correct");
 		const scienceFill = document.getElementById("science-fill");
-		const supportBtn = document.getElementById("support-btn");
-		const learnDocLink = document.getElementById("learn-doc-link");
 
 		const mapButtons = [];
 		const flatQuestions = [];
 		let countdownInterval = null;
 		let remainingSeconds = EXAM_TIME_SECONDS;
 		let isSubmitted = false;
-		let supportPopupShownThisSession = false;
 
 		function setStatus(message, isError) {
 			statusBox.textContent = message;
@@ -1325,76 +1181,6 @@
 			if (typeof totalScore === "number") {
 				footerResultLine.innerHTML = "🎉 Bạn đã hoàn thành! Điểm số: <strong>" + totalScore + "/" + MAX_SCORE + "</strong>";
 			}
-		}
-
-		function getAnsweredCount() {
-			let count = 0;
-			flatQuestions.forEach((item) => {
-				if (item.card.querySelector('input[type="radio"]:checked')) {
-					count += 1;
-				}
-			});
-			return count;
-		}
-
-		function showSupportOverlay() {
-			supportPopupShownThisSession = true;
-			const overlay = document.getElementById("support-overlay");
-			if (!overlay) return;
-			overlay.classList.add("active");
-			overlay.setAttribute("aria-hidden", "false");
-		}
-
-		function maybeShowSupportPopup(answeredCountInput) {
-			const supported = localStorage.getItem(SUPPORT_PROJECT_KEY) === "true";
-			if (supported || supportPopupShownThisSession) return;
-
-			const answeredCount = typeof answeredCountInput === "number" ? answeredCountInput : getAnsweredCount();
-			if (answeredCount < 2) return;
-
-			localStorage.setItem(SUPPORT_POPUP_PENDING_KEY, "true");
-			showSupportOverlay();
-		}
-
-		function restoreSupportPopupIfPending() {
-			const supported = localStorage.getItem(SUPPORT_PROJECT_KEY) === "true";
-			const pending = localStorage.getItem(SUPPORT_POPUP_PENDING_KEY) === "true";
-
-			if (supported) {
-				localStorage.removeItem(SUPPORT_POPUP_PENDING_KEY);
-				return;
-			}
-
-			if (pending) {
-				showSupportOverlay();
-			}
-		}
-
-		function trackMlsaClick() {
-			const counterUpLink = COUNTER_UP_ENDPOINT + "?t=" + Date.now();
-			fetch(counterUpLink, { method: "GET", cache: "no-store", mode: "no-cors" }).catch(() => {
-				const ping = new Image();
-				ping.src = counterUpLink;
-			});
-		}
-
-		function openSupportLink() {
-			window.open(MLSA_SUPPORT_LINK, "_blank", "noopener");
-			trackMlsaClick();
-			localStorage.setItem(SUPPORT_PROJECT_KEY, "true");
-			localStorage.removeItem(SUPPORT_POPUP_PENDING_KEY);
-		}
-
-		function handleSupportClick() {
-			openSupportLink();
-
-			const overlay = document.getElementById("support-overlay");
-			if (!overlay) return;
-
-			setTimeout(() => {
-				overlay.classList.remove("active");
-				overlay.setAttribute("aria-hidden", "true");
-			}, 5000);
 		}
 
 		function updateTimerText(text) {
@@ -1740,7 +1526,6 @@
 					}
 					label.classList.add("selected-option");
 					updateMapAnswered(globalIndex, true);
-					maybeShowSupportPopup();
 				});
 
 				const letterBubble = document.createElement("span");
@@ -2048,17 +1833,6 @@
 				});
 			}
 
-			if (supportBtn) {
-				supportBtn.addEventListener("click", handleSupportClick);
-			}
-
-			if (learnDocLink) {
-				learnDocLink.href = MLSA_SUPPORT_LINK;
-				learnDocLink.addEventListener("click", (event) => {
-					event.preventDefault();
-					openSupportLink();
-				});
-			}
 		}
 
 		function runMathTypeset() {
@@ -2069,7 +1843,6 @@
 
 		async function init() {
 			setupGlobalButtons();
-			restoreSupportPopupIfPending();
 
 			try {
 				const [vietDonEntries, vietPgEntries, anhDonEntries, anhPgEntries, toanEntries, tdkhEntries] = await Promise.all([

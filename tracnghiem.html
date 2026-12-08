@@ -110,118 +110,6 @@
         .btn-restart { background: #007bff; margin-top: 10px; }
         .score-board { text-align: center; font-size: 24px; font-weight: bold; margin: 20px 0; color: #dc3545; }
 
-        .support-overlay {
-          position: fixed;
-          inset: 0;
-          display: none;
-          align-items: center;
-          justify-content: center;
-          background: rgba(10, 22, 42, 0.35);
-          backdrop-filter: blur(6px);
-          -webkit-backdrop-filter: blur(6px);
-          z-index: 30000;
-          padding: 20px;
-        }
-
-        .support-overlay.active {
-          display: flex;
-        }
-
-        .support-popup {
-          width: min(680px, 96vw);
-          padding: 28px;
-          border-radius: 18px;
-          border: 1px solid rgba(255, 255, 255, 0.45);
-          background: linear-gradient(145deg, rgba(255, 255, 255, 0.72), rgba(240, 248, 255, 0.58));
-          box-shadow: 0 24px 50px rgba(0, 34, 68, 0.28);
-          color: #0d223a;
-          text-align: left;
-        }
-
-        .support-popup h2 {
-          margin: 0 0 12px;
-          color: #0a3d62;
-          font-size: 1.5rem;
-        }
-
-        .support-popup p {
-          margin: 0;
-          font-size: 1.02rem;
-          line-height: 1.75;
-        }
-
-        .support-btn {
-          margin-top: 18px;
-          width: 100%;
-          padding: 14px 16px;
-          border: none;
-          border-radius: 12px;
-          background: linear-gradient(135deg, #0d6efd, #0dcaf0);
-          color: #fff;
-          font-weight: 700;
-          font-size: 1rem;
-          cursor: pointer;
-          box-shadow: 0 10px 24px rgba(13, 110, 253, 0.28);
-          transition: transform 0.2s ease, box-shadow 0.2s ease;
-        }
-
-        .support-btn:hover {
-          transform: translateY(-1px);
-          box-shadow: 0 14px 28px rgba(13, 110, 253, 0.36);
-        }
-
-        .support-note {
-          margin-top: 10px;
-          font-size: 0.9rem;
-          color: #174a7f;
-        }
-
-        .learn-doc-box {
-          position: fixed;
-          top: 16px;
-          right: 16px;
-          z-index: 19000;
-          padding: 3px;
-          border-radius: 14px;
-          background: linear-gradient(135deg, #00b4d8, #0077b6, #4361ee);
-          box-shadow: 0 14px 34px rgba(0, 119, 182, 0.32);
-          animation: docGlow 2.2s ease-in-out infinite;
-        }
-
-        .learn-doc-link {
-          display: block;
-          color: #ffffff;
-          text-decoration: none;
-          font-size: 0.92rem;
-          font-weight: 700;
-          white-space: nowrap;
-          padding: 10px 14px;
-          border-radius: 11px;
-          background: linear-gradient(135deg, #0d6efd, #0dcaf0);
-          text-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
-          transition: transform 0.2s ease, box-shadow 0.2s ease;
-        }
-
-        .learn-doc-link:hover {
-          text-decoration: none;
-          transform: translateY(-1px);
-          box-shadow: 0 10px 24px rgba(13, 110, 253, 0.35);
-        }
-
-        @keyframes docGlow {
-          0% {
-            box-shadow: 0 12px 28px rgba(0, 119, 182, 0.25);
-          }
-
-          50% {
-            box-shadow: 0 16px 36px rgba(67, 97, 238, 0.4);
-          }
-
-          100% {
-            box-shadow: 0 12px 28px rgba(0, 119, 182, 0.25);
-          }
-        }
-
         .resource-box {
           margin-top: 28px;
           padding: 18px;
@@ -343,17 +231,6 @@
         }
 
         @media (max-width: 640px) {
-          .support-popup {
-            padding: 20px;
-          }
-
-          .support-popup h2 {
-            font-size: 1.3rem;
-          }
-
-          .support-popup p {
-            font-size: 0.98rem;
-          }
 
           .back-to-top {
             right: 14px;
@@ -369,15 +246,6 @@
             padding: 9px 12px;
           }
 
-          .learn-doc-box {
-            top: 10px;
-            right: 10px;
-            padding: 8px 10px;
-          }
-
-          .learn-doc-link {
-            font-size: 0.82rem;
-          }
         }
 
         @media (max-width: 1100px) {
@@ -414,16 +282,6 @@
     </style>
 </head>
 <body>
-
-<div class="learn-doc-box">
-  <a
-    id="learn-doc-link"
-    class="learn-doc-link"
-    href="https://learn.microsoft.com/vi-vn/plans/667ws7tmr06qx5?wt.mc_id=studentamb_508689"
-    target="_blank"
-    rel="noopener noreferrer"
-  >Học tập theo tài liệu</a>
-</div>
 
 <div class="container">
     <h1>Đề Thi Tâm Lý Học Đại Cương</h1>
@@ -469,20 +327,6 @@
       >📚 Tải Tài liệu Tâm lý học đại cương (PDF)</a>
     </div>
 </div>
-
-  <div id="support-overlay" class="support-overlay" aria-hidden="true">
-    <div class="support-popup" role="dialog" aria-modal="true" aria-labelledby="support-title">
-      <h2 id="support-title">Hỗ trợ dự án</h2>
-      <p>
-        Chào bạn, bộ đề TLHDC này mình đã dành rất nhiều công sức để lập trình và tổng hợp cho anh em.
-        Để giúp mình có thêm kinh phí duy trì Server cho dự án cá nhân và hoàn thành nhiệm vụ của Microsoft,
-        bạn chỉ cần giúp mình 1 click vào link tài trợ bên dưới. Hệ thống sẽ tự động mở đề thi ngay sau khi bạn click.
-        Cảm ơn bạn nhiều nhe ❤️
-      </p>
-      <button id="support-btn" type="button" class="support-btn">Click để ủng hộ & Tiếp tục làm bài</button>
-      <div class="support-note">Sau khi click, popup sẽ tự đóng sau 5 giây.</div>
-    </div>
-  </div>
 
   <button id="back-to-top" class="back-to-top" type="button" aria-label="Lên đầu trang" title="Lên đầu trang">↑</button>
   <button id="map-toggle-btn" class="map-toggle-btn" type="button">Question Map</button>
@@ -4577,95 +4421,7 @@ function getExamQuestions() {
 }
 // Render câu hỏi ra màn hình
 let currentExam = [];
-let supportPopupShownThisSession = false;
-const SUPPORT_PROJECT_KEY = 'is_supported_project';
-const SUPPORT_POPUP_PENDING_KEY = 'is_support_popup_pending_tlhdc';
-const MLSA_SUPPORT_LINK = 'https://learn.microsoft.com/vi-vn/plans/667ws7tmr06qx5?wt.mc_id=studentamb_508689';
-const COUNTER_UP_ENDPOINT = 'https://api.counterapi.dev/v1/whalio_study/mlsa_clicks/up';
 let questionStatuses = [];
-
-function getAnsweredCount() {
-  let count = 0;
-
-  currentExam.forEach((q, index) => {
-    const selected = document.querySelector(`input[name="q${index}"]:checked`);
-
-    if (selected) {
-      count++;
-    }
-  });
-
-  return count;
-}
-
-function maybeShowSupportPopup(answeredCountInput) {
-  const supported = localStorage.getItem(SUPPORT_PROJECT_KEY) === 'true';
-  if (supported || supportPopupShownThisSession) {
-    return;
-  }
-
-  const answeredCount = (typeof answeredCountInput === 'number') ? answeredCountInput : getAnsweredCount();
-  if (answeredCount < 5) {
-    return;
-  }
-
-  localStorage.setItem(SUPPORT_POPUP_PENDING_KEY, 'true');
-  showSupportOverlay();
-}
-
-function showSupportOverlay() {
-  supportPopupShownThisSession = true;
-  const overlay = document.getElementById('support-overlay');
-  if (!overlay) {
-    return;
-  }
-
-  overlay.classList.add('active');
-  overlay.setAttribute('aria-hidden', 'false');
-}
-
-function restoreSupportPopupIfPending() {
-  const supported = localStorage.getItem(SUPPORT_PROJECT_KEY) === 'true';
-  const pending = localStorage.getItem(SUPPORT_POPUP_PENDING_KEY) === 'true';
-
-  if (supported) {
-    localStorage.removeItem(SUPPORT_POPUP_PENDING_KEY);
-    return;
-  }
-
-  if (pending) {
-    showSupportOverlay();
-  }
-}
-
-function trackMlsaClick() {
-  const counterUpLink = COUNTER_UP_ENDPOINT + '?t=' + Date.now();
-
-  fetch(counterUpLink, { method: 'GET', cache: 'no-store', mode: 'no-cors' }).catch(() => {
-    const ping = new Image();
-    ping.src = counterUpLink;
-  });
-}
-
-function handleSupportClick() {
-  window.open(MLSA_SUPPORT_LINK, '_blank', 'noopener');
-
-  // Ghi nhận 1 lượt click để dashboard CounterAPI theo dõi đúng từ popup này.
-  trackMlsaClick();
-
-  localStorage.setItem(SUPPORT_PROJECT_KEY, 'true');
-  localStorage.removeItem(SUPPORT_POPUP_PENDING_KEY);
-
-  const overlay = document.getElementById('support-overlay');
-  if (!overlay) {
-    return;
-  }
-
-  setTimeout(() => {
-    overlay.classList.remove('active');
-    overlay.setAttribute('aria-hidden', 'true');
-  }, 5000);
-}
 
 function renderQuiz() {
     const quizArea = document.getElementById('quiz-area');
@@ -4835,22 +4591,17 @@ function checkAnswer(qIndex, selected, correct) {
     // Hiện giải thích
     if(explainBox) explainBox.style.display = 'block';
 
-    maybeShowSupportPopup();
 }
 
 // Nộp bài (Tính điểm tổng)
 function submitQuiz() {
     let score = 0;
-  let answeredCount = 0;
     const total = currentExam.length;
     
     currentExam.forEach((q, index) => {
         const correctVal = (q.answer !== undefined) ? q.answer : q.correct;
         
         const selected = document.querySelector(`input[name="q${index}"]:checked`);
-        if (selected) {
-          answeredCount++;
-        }
         if (selected && parseInt(selected.value, 10) === correctVal) {
             score++;
         }
@@ -4864,28 +4615,12 @@ function submitQuiz() {
     document.getElementById('score').innerText = `Kết quả: ${score}/${total} câu đúng`;
     document.getElementById('submit-btn').style.display = 'none';
 
-    // Dự phòng: nếu người dùng nộp bài mới làm đủ >= 5 câu thì vẫn hiển thị popup.
-    maybeShowSupportPopup(answeredCount);
-    
     // Cuộn xuống xem kết quả
     window.scrollTo(0, document.body.scrollHeight);
 }
 
 // Khởi chạy
 renderQuiz();
-restoreSupportPopupIfPending();
-
-const supportBtn = document.getElementById('support-btn');
-if (supportBtn) {
-  supportBtn.addEventListener('click', handleSupportClick);
-}
-
-const learnDocLink = document.getElementById('learn-doc-link');
-if (learnDocLink) {
-  learnDocLink.addEventListener('click', () => {
-    trackMlsaClick();
-  });
-}
 
 const mapToggleBtn = document.getElementById('map-toggle-btn');
 if (mapToggleBtn) {
