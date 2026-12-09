@@ -41,7 +41,6 @@ h2 { font-size:22px; line-height:1.4; }
 .reading-progress span { display:block; height:100%; background:var(--clay); width:100%; transform:scaleX(0); transform-origin:left; }
 .page { max-width:1228px; margin:auto; padding:40px 24px 64px; }
 .page-heading { display:flex; justify-content:space-between; align-items:center; gap:24px; margin-bottom:28px; }
-.exam-meta { margin-top:8px; color:var(--muted); font-size:14px; }
 .exam-layout { display:grid; grid-template-columns:minmax(0,1fr) 252px; align-items:start; gap:28px; }
 .exam-body { min-width:0; }
 .question { background:var(--surface); border-radius:8px; padding:28px; margin-bottom:16px; scroll-margin-top:96px; box-shadow:0 1px 2px #3c302008; }
@@ -148,7 +147,6 @@ dialog[open] { animation:dialog-in .22s var(--ease); }
   .page { padding:26px 12px calc(100px + env(safe-area-inset-bottom)); }
   .page-heading { gap:16px; align-items:flex-start; flex-direction:column; padding-inline:4px; margin-bottom:20px; }
   .page-heading .button { min-height:38px; font-size:13px; }
-  .exam-meta { font-size:13px; }
   .question { padding:20px 16px; margin-bottom:12px; }
   .question-heading { margin-bottom:12px; }
   .question-tags { gap:6px; }

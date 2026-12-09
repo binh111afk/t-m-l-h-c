@@ -142,7 +142,6 @@
     if (observer) observer.disconnect();
     $('exam-title').textContent = state.mode === 'mixed' ? 'Đề tổng hợp 5 chương' : `Chương ${state.mode}: ${CHAPTERS[Number(state.mode) - 1]}`;
     document.title = `${state.mode === 'mixed' ? 'Đề tổng hợp' : `Chương ${state.mode}`} · Giáo dục học`;
-    $('exam-meta').textContent = state.mode === 'mixed' ? '40 câu · 8 câu mỗi chương' : '40 câu · 16 nhận biết, 14 thông hiểu, 10 vận dụng';
     $('questions').innerHTML = state.questions.map(renderQuestion).join('');
     $('desktop-map').innerHTML = mapMarkup(false);
     $('mobile-map').innerHTML = mapMarkup(true);
